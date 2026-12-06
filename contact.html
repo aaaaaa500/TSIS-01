@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Alua Korganbek</title>
+  <meta name="description" content="How to reach Alua Korganbek: email, GitHub and a contact form.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="common.skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Alua Korganbek" data-i18n-attr="aria-label:common.homeAria">Alua Korganbek</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" data-i18n-attr="aria-label:common.menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About me</a></li>
+          <li><a href="plans.html" data-i18n="nav.plans">Plans</a></li>
+          <li><a href="contact.html" aria-current="page" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" role="group" data-i18n-attr="aria-label:common.lang">
+        <button type="button" class="lang-btn" data-lang="kk" aria-pressed="false">KK</button>
+        <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main" id="main">
+    <h1 data-i18n="contact.h1">Contact</h1>
+    <p data-i18n="contact.intro"></p>
+
+    <div class="contact-layout">
+      <section class="section fade-in" aria-labelledby="contact-direct-title">
+        <h2 id="contact-direct-title" data-i18n="contact.directTitle">Direct contacts</h2>
+        <ul class="contact-list">
+          <li>
+            <span class="label" data-i18n="contact.emailLabel">Email</span>
+            <a href="mailto:a_korganbek@kbtu.kz">a_korganbek@kbtu.kz</a>
+          </li>
+          <li>
+            <span class="label" data-i18n="contact.githubLabel">GitHub</span>
+            <a href="https://github.com/aaaaaa500" rel="noopener noreferrer">github.com/aaaaaa500</a>
+          </li>
+        </ul>
+        <a class="btn btn--primary" href="mailto:a_korganbek@kbtu.kz" data-i18n="contact.emailLabel">Email</a>
+      </section>
+
+      <section class="section fade-in" aria-labelledby="form-title">
+        <h2 id="form-title" data-i18n="form.title">Write a message</h2>
+
+        <div class="form-status" id="cf-status" role="status" aria-live="polite" hidden></div>
+
+        <form id="contact-form" novalidate>
+          <p class="form-note" id="cf-summary" role="alert" aria-live="polite" hidden></p>
+          <div class="honeypot" aria-hidden="true">
+            <label for="cf-botcheck">Leave this field empty</label>
+            <input type="text" id="cf-botcheck" name="botcheck" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="field">
+            <label for="cf-name" data-i18n="form.name">Name</label>
+            <input type="text" id="cf-name" name="name" autocomplete="name" required
+                   data-i18n-attr="placeholder:form.namePh" placeholder="Your name">
+            <span class="field-error" id="cf-error-name" aria-live="polite" hidden></span>
+          </div>
+
+          <div class="field">
+            <label for="cf-email" data-i18n="form.email">Email</label>
+            <input type="email" id="cf-email" name="email" autocomplete="email" required
+                   data-i18n-attr="placeholder:form.emailPh" placeholder="you@example.com">
+            <span class="field-error" id="cf-error-email" aria-live="polite" hidden></span>
+          </div>
+
+          <div class="field">
+            <label for="cf-message" data-i18n="form.message">Message</label>
+            <textarea id="cf-message" name="message" rows="5" required
+                      data-i18n-attr="placeholder:form.messagePh" placeholder="What would you like to write about?"></textarea>
+            <span class="field-error" id="cf-error-message" aria-live="polite" hidden></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary" id="cf-submit" data-i18n="form.submit">Send message</button>
+        </form>
+      </section>
+    </div>
+
+    <section class="section fade-in" aria-labelledby="privacy-title">
+      <h2 id="privacy-title" data-i18n="contact.privacyTitle">Privacy</h2>
+      <div class="info-block">
+        <p data-i18n="contact.privacyText"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="footer-year">2026</span> Alua Korganbek. <span data-i18n="footer.rights">All rights reserved.</span></p>
+    <p data-i18n="footer.note"></p>
+  </footer>
+
+  <script>window.PAGE = "contact";</script>
+  <script src="translations/kk.js"></script>
+  <script src="translations/ru.js"></script>
+  <script src="translations/en.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

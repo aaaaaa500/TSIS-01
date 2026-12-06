@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alua Korganbek — Information Systems student</title>
+  <meta name="description" content="Personal website of Alua Korganbek, 3rd-year Information Systems student at KBTU (Almaty).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <meta property="og:image" content="https://bolt.new/static/og_default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="common.skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Alua Korganbek" data-i18n-attr="aria-label:common.homeAria">Alua Korganbek</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" data-i18n-attr="aria-label:common.menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page" data-i18n="nav.home">Home</a></li>
+          <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About me</a></li>
+          <li><a href="plans.html" data-i18n="nav.plans">Plans</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" role="group" data-i18n-attr="aria-label:common.lang">
+        <button type="button" class="lang-btn" data-lang="kk" aria-pressed="false">KK</button>
+        <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main" id="main">
+    <section class="hero fade-in">
+      <div class="hero-layout">
+        <div class="hero-photo-wrap">
+          <img class="hero-photo" src="images/photo.jpg" alt="Alua Korganbek, KBTU Information Systems student" data-i18n-attr="alt:home.photoAlt" width="360" height="480" loading="lazy">
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="home.greeting">Hello! I am</p>
+          <h1><span class="name" data-i18n="home.name">Alua Korganbek</span></h1>
+          <p data-i18n="home.role">a 3rd-year Information Systems student at KBTU in Almaty.</p>
+          <p class="hero-lead" data-i18n="home.lead"></p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="projects.html" data-i18n="home.ctaProjects">View projects</a>
+            <a class="btn btn--ghost" href="contact.html" data-i18n="home.ctaContact">Contact me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section fade-in">
+      <h2 data-i18n="home.skillsTitle">What I work with</h2>
+      <p data-i18n="home.skillsText"></p>
+      <div class="skill-tags" aria-label="Skills">
+        <span class="skill-tag" data-i18n="home.skillPython">Python</span>
+        <span class="skill-tag" data-i18n="home.skillDjango">Django / DRF</span>
+        <span class="skill-tag" data-i18n="home.skillFastApi">FastAPI</span>
+        <span class="skill-tag" data-i18n="home.skillScikit">scikit-learn</span>
+        <span class="skill-tag" data-i18n="home.skillData">pandas / NumPy</span>
+        <span class="skill-tag" data-i18n="home.skillPostgres">PostgreSQL</span>
+        <span class="skill-tag" data-i18n="home.skillSqlite">SQLite</span>
+        <span class="skill-tag" data-i18n="home.skillDocker">Docker · learning</span>
+        <span class="skill-tag" data-i18n="home.skillJava">Java OOP</span>
+        <span class="skill-tag" data-i18n="home.skillAngular">Angular / TypeScript</span>
+      </div>
+    </section>
+
+    <section class="section fade-in">
+      <h2 data-i18n="home.valuesTitle">What drives me</h2>
+      <p data-i18n="home.valuesText"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="footer-year">2026</span> Alua Korganbek. <span data-i18n="footer.rights">All rights reserved.</span></p>
+    <p data-i18n="footer.note"></p>
+  </footer>
+
+  <script>window.PAGE = "home";</script>
+  <script src="translations/kk.js"></script>
+  <script src="translations/ru.js"></script>
+  <script src="translations/en.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

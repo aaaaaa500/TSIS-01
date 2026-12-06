@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About me — Alua Korganbek</title>
+  <meta name="description" content="Professional interests, hobbies, achievements and extracurricular experience of Alua Korganbek.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="common.skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Alua Korganbek" data-i18n-attr="aria-label:common.homeAria">Alua Korganbek</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" data-i18n-attr="aria-label:common.menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="about.html" aria-current="page" data-i18n="nav.about">About me</a></li>
+          <li><a href="plans.html" data-i18n="nav.plans">Plans</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" role="group" data-i18n-attr="aria-label:common.lang">
+        <button type="button" class="lang-btn" data-lang="kk" aria-pressed="false">KK</button>
+        <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main" id="main">
+    <h1 data-i18n="about.h1">About me</h1>
+
+    <section class="section fade-in" aria-labelledby="about-interests-title">
+      <h2 id="about-interests-title" data-i18n="about.interestsTitle">Professional interests</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3 data-i18n="about.int1t"></h3>
+          <p data-i18n="about.int1d"></p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="about.int2t"></h3>
+          <p data-i18n="about.int2d"></p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="about.int3t"></h3>
+          <p data-i18n="about.int3d"></p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="about.int4t"></h3>
+          <p data-i18n="about.int4d"></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section fade-in" aria-labelledby="about-hobbies-title">
+      <h2 id="about-hobbies-title" data-i18n="about.hobbiesTitle">Hobbies</h2>
+      <div class="info-block">
+        <ul>
+          <li data-i18n="about.hobby1"></li>
+          <li data-i18n="about.hobby2"></li>
+        </ul>
+        <p data-i18n="about.balance"></p>
+      </div>
+    </section>
+
+    <section class="section fade-in" aria-labelledby="about-achieve-title">
+      <h2 id="about-achieve-title" data-i18n="about.achieveTitle">Achievements</h2>
+      <div class="info-block">
+        <ul>
+          <li data-i18n="about.ach1"></li>
+          <li data-i18n="about.ach2"></li>
+          <li data-i18n="about.ach3"></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section fade-in" aria-labelledby="about-extra-title">
+      <h2 id="about-extra-title" data-i18n="about.extraTitle">Extracurricular</h2>
+      <div class="info-block">
+        <p data-i18n="about.extra"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="footer-year">2026</span> Alua Korganbek. <span data-i18n="footer.rights">All rights reserved.</span></p>
+    <p data-i18n="footer.note"></p>
+  </footer>
+
+  <script>window.PAGE = "about";</script>
+  <script src="translations/kk.js"></script>
+  <script src="translations/ru.js"></script>
+  <script src="translations/en.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
